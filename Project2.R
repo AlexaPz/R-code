@@ -1,13 +1,5 @@
 #========================================================================
 # PROGRAMMER: Alexa Perez
-# PANTHER ID: 6320502
-#
-# CLASS: COP4830
-# SECTION: RVAA 1258
-# SEMESTER: Fall 2025
-# CLASSTIME: Online
-# CERTIFICATION: I understand FIU’s academic policies, and I certify that this
-# work is my own and that none of it is the work of any other person.
 #=============================================================================
 
 # install.packages('triangle')
